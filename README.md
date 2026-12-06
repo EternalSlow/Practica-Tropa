@@ -4,7 +4,7 @@
 
 ## Стек
 
-- Vue 3, Composition API, `<script setup>`
+- Vue 3
 - Vue Router 4
 - Vite 7
 
